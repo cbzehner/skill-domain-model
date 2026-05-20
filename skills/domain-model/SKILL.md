@@ -52,3 +52,11 @@ Find drift.
 - ADRs explain why, not just what changed.
 - Prefer one small context file until the repo proves it has multiple bounded contexts.
 - Do not rewrite large documentation surfaces unless the user asked for it.
+
+## Handoffs
+
+- If clarified language is ready to become implementation work, route to `plan`.
+- If a term conflict reveals structural risk, route to `review --as architecture`.
+- If UI copy or labels are the surface where language matters, route to `design content`.
+- If the insight is a reusable project gotcha but not repo documentation, route to `repo-memory learning`.
+- If the discussion is still mostly a decision interview, route to `counsel --interview`.
