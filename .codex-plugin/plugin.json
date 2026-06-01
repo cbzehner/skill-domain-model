@@ -1,24 +1,30 @@
 {
   "name": "domain-model",
-  "version": "0.1.0",
-  "description": "Maintain lightweight repo domain language through CONTEXT.md, ADRs, and code-vocabulary drift checks.",
+  "version": "1.0.0",
+  "description": "Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditing CONTEXT.md, CONTEXT-MAP.md, or docs/adr/, when a plan needs architecture-language grounding, or when the user asks for domain model, glossary, ubiquitous language, ADR, bounded context, or vocabulary drift review.",
   "author": {
     "name": "cbzehner",
-    "email": "chris@cbzehner.com",
     "url": "https://github.com/cbzehner"
   },
   "homepage": "https://github.com/cbzehner/skill-domain-model",
   "repository": "https://github.com/cbzehner/skill-domain-model",
   "license": "MIT",
-  "keywords": ["domain-model", "context", "adr", "glossary", "architecture"],
+  "keywords": [
+    "domain-model",
+    "domain",
+    "model",
+    "agent-skill"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Domain Model",
-    "shortDescription": "Keep repo language aligned with code.",
-    "longDescription": "Lightweight domain-language skill for CONTEXT.md, ADRs, glossary updates, and code/docs vocabulary drift audits.",
+    "shortDescription": "Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditi...",
+    "longDescription": "Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditing CONTEXT.md, CONTEXT-MAP.md, or docs/adr/, when a plan needs architecture-language grounding, or when the user asks for domain model, glossary, ubiquitous language, ADR, bounded context, or vocabulary drift review.",
     "developerName": "cbzehner",
-    "category": "Architecture",
-    "capabilities": ["Review", "Write"],
+    "category": "Productivity",
+    "capabilities": [
+      "Productivity"
+    ],
     "websiteURL": "https://github.com/cbzehner/skill-domain-model"
   }
 }

@@ -1,10 +1,60 @@
-# Domain Model Skill
+# Domain Model
 
-Lightweight repo language alignment for `CONTEXT.md`, ADRs, and code/docs vocabulary drift.
+Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditing CONTEXT.md, CONTEXT-MAP.md, or docs/adr/, when a plan needs architecture-language grounding, or when the user asks for domain model, glossary, ubiquitous language, ADR, bounded context, or vocabulary drift review.
 
-## Installation
+## Skill
+
+This repository packages one portable agent skill:
+
+- `domain-model` - Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditing CONTEXT.md, CONTEXT-MAP.md, or docs/adr/, when a plan needs architecture-language grounding, or when the user asks for domain model, glossary, ubiquitous language, ADR, bounded context, or vocabulary drift review.
+
+The canonical skill body lives at `skills/domain-model/SKILL.md`. Keep behavior changes there; keep this README focused on installation and packaging.
+
+## Install
+
+Clone the repository, then run the installer:
 
 ```bash
-ln -sfn ~/Developer/Personal/skill-domain-model/skills/domain-model ~/.claude/skills/domain-model
-ln -sfn ~/Developer/Personal/skill-domain-model/skills/domain-model ~/.codex/skills/domain-model
+git clone https://github.com/cbzehner/skill-domain-model.git
+cd skill-domain-model
+./install.sh all
 ```
+
+Install targets:
+
+- `./install.sh claude` -> `~/.claude/skills/domain-model`
+- `./install.sh codex` -> `~/.codex/skills/domain-model`
+- `./install.sh agents` -> `~/.agents/skills/domain-model` for generic agent harnesses such as Pi/Hermes-style setups
+- `./install.sh opencode` -> `~/.config/opencode/skills/domain-model`
+- `./install.sh all --copy` copies files instead of symlinking
+
+Manual installation is just a symlink or copy from `skills/domain-model` into your agent's skills directory.
+
+## Compatibility
+
+This repo uses the common `skills/<name>/SKILL.md` layout so agents that understand file-based skills can load it directly. Host-specific metadata is included where useful:
+
+- Claude Code: `.claude-plugin/plugin.json` and direct `~/.claude/skills` install
+- Codex CLI: `.codex-plugin/plugin.json` with `skills: "./skills/"` and direct `~/.codex/skills` install
+- Other agents: direct install to the agent's skills directory; unsupported frontmatter fields can be ignored
+
+Some skills mention optional host tools such as `Task`, `Agent`, `Skill`, MCP tools, or browser automation CLIs. On hosts that do not provide those tools, adapt to equivalent local capabilities and keep the same workflow intent.
+
+## Public Safety
+
+These repositories are public. Do not commit organization-specific instructions, private repository names, secrets, tokens, cookies, raw session logs, customer data, or machine-local paths. Use environment variables and generic paths in examples.
+
+## Repository Layout
+
+```text
+.claude-plugin/plugin.json   # Claude plugin metadata
+.codex-plugin/plugin.json    # Codex plugin metadata
+install.sh                   # Symlink/copy installer for common agent skill dirs
+skills/domain-model/SKILL.md
+README.md
+LICENSE
+```
+
+## License
+
+MIT

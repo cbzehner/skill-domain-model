@@ -1,10 +1,10 @@
 {
   "name": "domain-model",
-  "description": "Maintain lightweight repo domain language through CONTEXT.md, ADRs, and code-vocabulary drift checks.",
-  "version": "0.1.0",
+  "description": "Align a repo's domain language with its docs and code. Use when terms are fuzzy or conflicting, when adding or auditing CONTEXT.md, CONTEXT-MAP.md, or docs/adr/, when a plan needs architecture-language grounding, or when the user asks for domain model, glossary, ubiquitous language, ADR, bounded context, or vocabulary drift review.",
+  "version": "1.0.0",
   "author": {
     "name": "cbzehner",
-    "email": "chris@cbzehner.com"
+    "url": "https://github.com/cbzehner"
   },
   "repository": "https://github.com/cbzehner/skill-domain-model",
   "license": "MIT"
