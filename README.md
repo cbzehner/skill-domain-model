@@ -49,6 +49,10 @@ LICENSE
 
 These repos are public. Keep private repo names, secrets, customer data, raw logs, cookies, and absolute filesystem paths out of examples.
 
+## Credits
+
+- The opinionated canonical-term rule (`_Avoid:_` aliases, promote only settled terms) is adapted from the glossary format in Matt Pocock's [`teach`](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach) skill.
+
 ## License
 
 MIT

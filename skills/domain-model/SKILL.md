@@ -49,6 +49,7 @@ Find drift.
 ## Artifact Rules
 
 - `CONTEXT.md` is a glossary and invariant file, not a spec or scratchpad.
+- Be opinionated: when several names exist for one concept, pick the canonical term and list the rest as `_Avoid:_` aliases under the entry. Promote a term only once it is settled in code or product reality, not aspirationally.
 - ADRs explain why, not just what changed.
 - Prefer one small context file until the repo proves it has multiple bounded contexts.
 - Do not rewrite large documentation surfaces unless the user asked for it.
@@ -60,3 +61,7 @@ Find drift.
 - If UI copy or labels are the surface where language matters, route to `design content`.
 - If the insight is a reusable project gotcha but not repo documentation, route to `repo-memory learning`.
 - If the discussion is still mostly a decision interview, route to `counsel --interview`.
+
+## Credits
+
+- The opinionated canonical-term rule (`_Avoid:_` aliases, promote only settled terms) is adapted from the glossary format in Matt Pocock's [`teach`](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach) skill.
