@@ -1,3 +1,5 @@
+> **Moved:** this skill now lives in [cbzehner/skills](https://github.com/cbzehner/skills) under `skills/domain-model/`. This repo is archived and read-only.
+
 # Domain Model
 
 Keep a repo's language aligned across docs, code, and plans. The skill helps with glossaries, bounded contexts, ADRs, and places where terms have started to drift.
